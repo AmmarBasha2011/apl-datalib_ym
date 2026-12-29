@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة datalib_ym للغة APL
 
 مكتبة datalib_ym للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datalib_ym`.
